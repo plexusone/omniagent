@@ -26,7 +26,7 @@ require (
 	github.com/mdp/qrterminal/v3 v3.2.1
 	github.com/moby/moby/api v1.57.0
 	github.com/moby/moby/client v0.6.3
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/ogen-go/ogen v1.25.0
 	github.com/pion/webrtc/v4 v4.2.29
 	github.com/pkoukk/tiktoken-go v0.1.8
